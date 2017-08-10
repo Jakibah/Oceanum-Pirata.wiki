@@ -8,12 +8,13 @@ Something like no man's sky but on the sea.
 
 ## Roadmap
 (> is actual phase)
+(^ finished phase)
 
     >Finishing engine
     Bug fixing and engine testing
     Multiplayer support
     Adding core features
-         Terrain Generation
+         ^Terrain Generation
          Class system
          And more (Will be revealed here later on.)
     Alpha testing
